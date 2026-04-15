@@ -1,0 +1,55 @@
+body{
+    font-size: 0;
+}
+.lado-derecho{
+    display: inline-block;
+    vertical-align: top;
+}
+.container{
+    width:620px;
+    margin:20px;
+}
+.fila-superior{
+    margin-bottom: 10px;
+}
+.rojo{
+    background-color:red;
+    width: 250px;
+    height: 200px;
+    display: inline-block;
+    border: solid 4px black;
+    margin-right: 10px;
+    vertical-align:top;
+}
+.amarillo{
+    background-color:yellow;
+    width:340px;
+    height:90px;
+    border: solid 4px black;
+    margin-bottom: 10px;
+}
+.Contenedor{
+    width:40%;
+    height:25%;
+    display: inline-block;
+}
+.Blanca{
+    width: 160px;
+    height:100px;
+    background-color: aliceblue;
+    display: inline-block;
+    border: solid 4px black;
+}
+.Blanca2{
+    width: 160px;
+    height:100px;
+    background-color: aliceblue;
+    display: inline-block;
+    border: solid 4px black;
+}
+.azul{
+    width: 600px;
+    height:200px;
+    background-color: blue;
+    border: solid 4px black;
+}
